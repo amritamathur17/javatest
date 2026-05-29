@@ -8,15 +8,12 @@ public class Main {
 
         if (trigger == 5) {
 
-            char[] srcArray = source.toCharArray();
+            for (int i = 0;
+                 i < source.length() && i < dest.length;
+                 i++) {
 
-            System.arraycopy(
-                srcArray,
-                0,
-                dest,
-                0,
-                Math.min(srcArray.length, dest.length)
-            );
+                dest[i] = source.charAt(i);
+            }
 
             System.out.println(dest);
         }
